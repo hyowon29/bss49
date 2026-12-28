@@ -1,0 +1,9 @@
+gradio>=6.0
+opencv-python-headless
+ultralytics
+faster-whisper
+edge-tts
+imageio-ffmpeg
+numpy
+requests
+pytesseract
